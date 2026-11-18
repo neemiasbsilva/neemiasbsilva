@@ -26,7 +26,7 @@ More on [Google Scholar](https://scholar.google.com/citations?user=equ6V_MAAAAJ&
 
 ### Recent projects
 <!-- projects starts -->
-[multimodal-LLMs-see-sentiment](https://github.com/neemiasbsilva/multimodal-LLMs-see-sentiment) - 2026-11-16  
+[multimodal-LLMs-see-sentiment](https://github.com/neemiasbsilva/multimodal-LLMs-see-sentiment) - 2026-11-18  
 Multimodal LLMs see sentiment better through description than by direct classification. 95.8% F1 on…
 
 [CultureFinetuneSteerMLLM](https://github.com/neemiasbsilva/CultureFinetuneSteerMLLM) - 2026-11-10  
