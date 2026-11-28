@@ -26,11 +26,11 @@ More on [Google Scholar](https://scholar.google.com/citations?user=equ6V_MAAAAJ&
 
 ### Recent projects
 <!-- projects starts -->
-[MLLMs-persona-evaluation](https://github.com/neemiasbsilva/MLLMs-persona-evaluation) - 2026-11-27  
-[DCOSS-IoT 2026 22nd] Stable Behavior, Limited Variation: Persona Validity in LLM Agents for Urban Sentiment…
-
 [multimodal-LLMs-see-sentiment](https://github.com/neemiasbsilva/multimodal-LLMs-see-sentiment) - 2026-11-27  
 Multimodal LLMs see sentiment better by describing an image than by classifying it directly: 95.8% F1 on…
+
+[MLLMs-persona-evaluation](https://github.com/neemiasbsilva/MLLMs-persona-evaluation) - 2026-11-27  
+[DCOSS-IoT 2026 22nd] Stable Behavior, Limited Variation: Persona Validity in LLM Agents for Urban Sentiment…
 
 [CultureFinetuneSteerMLLM](https://github.com/neemiasbsilva/CultureFinetuneSteerMLLM) - 2026-11-10  
 This repository complements Population Fidelity: Evaluating Population Representativeness in LLMs. (Main…
