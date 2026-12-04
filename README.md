@@ -6,6 +6,8 @@ More at [neemiasbuceli.dev](https://neemiasbuceli.dev)
 
 ### Papers
 <!-- papers starts -->
+[When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses](https://arxiv.org/abs/2612.04885) - 2026-12-03
+
 [Population Fidelity: Evaluating Population Representativeness in LLMs](https://arxiv.org/abs/2609.36253) - 2026-09-28
 
 [Persona Prompting in Multimodal Urban Perception: Descriptive Convergence and Interpretive Variation](https://minds-lab-utfpr.github.io/Persona-Interpretive-Analysis/) - 2026-08-07
