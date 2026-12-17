@@ -29,6 +29,10 @@ PAPER_OVERRIDES = {
         "url": "https://minds-lab-utfpr.github.io/Persona-Interpretive-Analysis/",
         "date": "2026-08-07",
     },
+    "2609.36253": {
+        "url": "https://minds-lab-utfpr.github.io/population-fidelity-page/",
+        "date": "2026-12-17",
+    },
 }
 
 OLDER_PAPERS = [
