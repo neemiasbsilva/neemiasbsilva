@@ -28,8 +28,8 @@ More on [Google Scholar](https://scholar.google.com/citations?user=equ6V_MAAAAJ&
 
 ### Recent projects
 <!-- projects starts -->
-[CultureFinetuneSteerMLLM](https://github.com/neemiasbsilva/CultureFinetuneSteerMLLM) - 2026-12-17  
-This repository complements Population Fidelity: Evaluating Population Representativeness in LLMs. (Main…
+[CultureFinetuneSteerMLLM](https://github.com/neemiasbsilva/CultureFinetuneSteerMLLM) - 2026-12-19  
+[ICLR 2027] This repository complements Population Fidelity: Evaluating Population Representativeness in…
 
 [popfidelity](https://github.com/neemiasbsilva/popfidelity) - 2026-11-27  
 popfidelity tests whether an LLM represents human subgroups. One Rust core powers identical Python, R, and…
