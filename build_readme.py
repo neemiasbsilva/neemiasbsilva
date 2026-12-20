@@ -17,9 +17,14 @@ README = Path(__file__).parent / "README.md"
 ARXIV_API = "https://export.arxiv.org/api/query"
 ARXIV_AUTHOR = 'au:"da Silva, Neemias"'
 GITHUB_API = f"https://api.github.com/users/{USER}/repos"
+GITHUB_REPO_API = "https://api.github.com/repos"
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 SKIP_REPOS = {USER}
+
+PINNED_REPOS = [
+    "CriticalMaking/LLM-population-fidelity",
+]
 
 PAPER_OVERRIDES = {
     "2604.28048": {
@@ -121,11 +126,17 @@ def fetch_papers():
 
 
 def fetch_projects(limit=5):
-    """Return own repos, most recently pushed first.
+    """Return PINNED_REPOS plus own repos, most recently pushed first.
 
-    Forks, archived repos and repos with no description are dropped.
-    SKIP_REPOS excludes this repo, which the workflow commits to on every
-    run and would otherwise pin itself to the top of its own list.
+    The user repos endpoint only lists repos this account owns, so
+    organization repos never appear in it. PINNED_REPOS names those by
+    owner/name; each is fetched on its own, always shown, labelled with its
+    owner, and counted against the limit. Own repos fill the remaining
+    slots.
+
+    Forks, archived repos and repos with no description are dropped from
+    own repos. SKIP_REPOS excludes this repo, which the workflow commits to
+    on every run and would otherwise pin itself to the top of its own list.
     """
     query = urllib.parse.urlencode({"per_page": 100, "sort": "pushed", "type": "owner"})
     headers = {"Accept": "application/vnd.github+json"}
@@ -134,18 +145,35 @@ def fetch_projects(limit=5):
         headers["Authorization"] = f"Bearer {token}"
     repos = json.loads(fetch(f"{GITHUB_API}?{query}", headers))
 
-    projects = []
+    pinned = []
+    for full_name in PINNED_REPOS:
+        repo = json.loads(fetch(f"{GITHUB_REPO_API}/{full_name}", headers))
+        pinned.append(
+            (
+                repo["full_name"],
+                repo["html_url"],
+                repo["pushed_at"][:10],
+                (repo.get("description") or "").strip(),
+            )
+        )
+
+    pinned_urls = {url for _, url, _, _ in pinned}
+    recent = []
     for repo in repos:
         if repo["fork"] or repo["archived"] or repo["name"] in SKIP_REPOS:
             continue
+        if repo["html_url"] in pinned_urls:
+            continue
         if not (repo.get("description") or "").strip():
             continue
-        projects.append(
+        recent.append(
             (repo["name"], repo["html_url"], repo["pushed_at"][:10], repo["description"].strip())
         )
 
+    recent.sort(key=lambda project: project[2], reverse=True)
+    projects = pinned + recent[: max(limit - len(pinned), 0)]
     projects.sort(key=lambda project: project[2], reverse=True)
-    return projects[:limit]
+    return projects
 
 
 def shorten(text, length=110):
