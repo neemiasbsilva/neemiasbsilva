@@ -28,6 +28,9 @@ More on [Google Scholar](https://scholar.google.com/citations?user=equ6V_MAAAAJ&
 
 ### Recent projects
 <!-- projects starts -->
+[CriticalMaking/LLM-population-fidelity](https://github.com/CriticalMaking/LLM-population-fidelity) - 2026-12-19  
+[ICLR 2027] Population Fidelity: Evaluating Population Representativeness in LLMs (Complementary repository…
+
 [CultureFinetuneSteerMLLM](https://github.com/neemiasbsilva/CultureFinetuneSteerMLLM) - 2026-12-19  
 [ICLR 2027] This repository complements Population Fidelity: Evaluating Population Representativeness in…
 
@@ -39,9 +42,6 @@ Multimodal LLMs see sentiment better by describing an image than by classifying 
 
 [MLLMs-persona-evaluation](https://github.com/neemiasbsilva/MLLMs-persona-evaluation) - 2026-11-27  
 [DCOSS-IoT 2026 22nd] Stable Behavior, Limited Variation: Persona Validity in LLM Agents for Urban Sentiment…
-
-[Persona-Interpretive-Analysis](https://github.com/neemiasbsilva/Persona-Interpretive-Analysis) - 2026-09-19  
-[EMNLP 2026 Workshop Pandora] Persona Prompting in Multimodal Urban Perception: Descriptive Convergence and…
 <!-- projects ends -->
 More on [GitHub](https://github.com/neemiasbsilva?tab=repositories)
 
