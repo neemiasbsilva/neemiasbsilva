@@ -28,7 +28,7 @@ More on [Google Scholar](https://scholar.google.com/citations?user=equ6V_MAAAAJ&
 
 ### Recent projects
 <!-- projects starts -->
-[CriticalMaking/LLM-population-fidelity](https://github.com/CriticalMaking/LLM-population-fidelity) - 2026-12-19  
+[CriticalMaking/LLM-population-fidelity](https://github.com/CriticalMaking/LLM-population-fidelity) - 2026-12-22  
 [ICLR 2027] Population Fidelity: Evaluating Population Representativeness in LLMs (Complementary repository…
 
 [mllm-perceptsent-persona-fidelity](https://github.com/neemiasbsilva/mllm-perceptsent-persona-fidelity) - 2026-12-19  
